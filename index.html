@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexora Chat | Premium Messaging</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-blur"></div>
+    <div class="app-container">
+        <!-- Login Section -->
+        <div id="loginContainer" class="login-wrapper">
+            <div class="glass-card login-card">
+                <h1>Welcome to <span class="gradient-text">Nexora</span></h1>
+                <p>Enter your username to start chatting</p>
+                <div class="input-group">
+                    <input type="text" id="usernameInput" placeholder="How should we call you?" autocomplete="off">
+                    <button id="setUsernameButton" class="primary-btn">Join Chat</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Chat Section (Hidden by default) -->
+        <div id="chatContainer" class="chat-wrapper" style="display: none;">
+            <div class="glass-card chat-card">
+                <header class="chat-header">
+                    <div class="status-indicator"></div>
+                    <h2>Global Chat</h2>
+                </header>
+                <div id="messageList" class="message-area">
+                    <!-- Messages will appear here -->
+                    <div class="system-message">Welcome to the Nexora global chat! 👋</div>
+                </div>
+                <footer class="chat-footer">
+                    <div class="input-container">
+                        <input type="text" id="messageInput" placeholder="Type a message..." autocomplete="off">
+                        <button id="sendButton" class="send-btn">
+                            <svg viewBox="0 0 24 24" width="24" height="24">
+                                <path fill="currentColor" d="M2.01 21L23 12L2.01 3L2 10l15 2l-15 2z"></path>
+                            </svg>
+                        </button>
+                    </div>
+                </footer>
+            </div>
+        </div>
+    </div>
+    <script src="dist/bundle.js"></script>
+</body>
+</html>
